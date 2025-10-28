@@ -1,0 +1,29 @@
+/* ....................................course-page.................. */
+#courses ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 20px 0;
+    justify-content: center;
+}
+#courses ul li {
+    flex-basis: 300px;
+    display: flex;
+    flex-direction: column;
+    background-color: #ffffff;
+    border: 1px solid #dddddd;
+    border-radius: 12px;
+    padding: 20px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+#courses h3 {
+    margin-top: 0;
+    font-size: 20px;
+    color: #222222;
+}
+#courses p {
+    flex-grow: 1;
+    font-size: 16px;
+    line-height: 24px;
+    margin-bottom: 16px;
+}

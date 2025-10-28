@@ -1,0 +1,53 @@
+/* ..........................................feedback-page.................. */
+form {
+    /* max-width: fit-content; */
+    margin: auto;
+  width:100%;
+  box-sizing: border-box;
+  padding:20px;
+  background-color: #f9f9f9;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  box-shadow: 0px 0px 10px #ccc;
+}
+label {
+  display: block;
+  /* display: inline-block; */
+  margin-bottom: 8px;
+  font-weight: bold;
+  /* font-size: 16px;
+  color: #333; */
+}
+input[type="text"],
+input[type="email"],
+select,
+textarea {
+  width: 100%;
+  padding: 10px;
+  font-size: 15px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  box-sizing: border-box;
+  /* margin-bottom: 15px; */
+}
+input:focus,
+textarea:focus,
+select:focus {
+  border-color: #4CAF50;
+  outline: none;
+  box-shadow: 0 0 5px #4CAF50;
+}
+button {
+  display: inline-block;
+  width: 100%;
+  background-color:#049b0c;
+  color: white;
+  padding: 12px;
+  font-size: 16px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+button:hover {
+  background-color: #4CAF50;
+}

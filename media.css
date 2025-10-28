@@ -1,0 +1,70 @@
+@media (max-width: 768px)  /*.... For-Tablets....*/
+{
+nav ul {
+    flex-direction: column;
+    align-items: center;
+  }
+nav li {
+    margin: 10px 0;
+  }
+#courses ul {
+    flex-wrap: wrap;
+    gap: 15px;
+  }
+#courses li {
+    flex-basis: 45%;
+  }
+h1 {
+    font-size: 24px;
+  }
+p {
+    font-size: 14px;
+  }
+main {
+    padding: 15px;
+  }
+}
+@media (max-width: 480px)   /*.....for phone.......*/
+{
+nav ul {
+    flex-direction: column;
+    gap: 8px;
+  }
+nav a {
+    font-size: 14px;
+    padding: 8px;
+  }
+#courses li {
+    flex-basis: 100%;
+  }
+img {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+  }
+h1 {
+    font-size: 20px;
+  }
+h2 {
+    font-size: 18px;
+  }
+p {
+    font-size: 13px;
+  }
+table {
+    display: block;
+    overflow-x: auto;
+    width: 100%;
+    border: 1px solid #ccc;
+  }
+main {
+    padding: 10px;
+    margin: 0 5px;
+  }
+footer {
+    font-size: 12px;
+    padding: 8px;
+  }
+}
+
+

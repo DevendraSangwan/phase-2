@@ -1,0 +1,173 @@
+*{
+    margin: 0;
+    padding: 0;
+
+}
+.montaga-regular {
+  font-family: "Montaga", serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+body{
+
+    background-color: black;
+    color: white;
+    font-family: montaga-regular;
+}
+nav{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    height: 100px;
+    background-color: blue;
+    border: 3px solid white;
+}
+.left{
+    font-size: 1.3rem;
+}
+nav ul{
+    display: flex;
+    justify-content: center;
+ 
+}
+nav ul li{
+    list-style: none;
+    margin: 0px 30px;
+}
+nav ul li a{
+    text-decoration: none;
+    color: white;
+}
+nav ul li a:hover{
+    text-decoration: none;
+    color: aqua;
+    font-size: 1.2rem;
+}
+.firstsection{
+    display: flex;
+    justify-content: space-around;
+    margin: 100px 0px;
+}
+
+.firstsection > div{
+    width: 30%;
+}
+.purple{
+    color: aqua;
+}
+.text-gray{
+    color: gray;
+}
+.leftsection{
+  
+    width: 50%;
+    font-size: 2rem;
+    margin: 30px ;
+}
+.leftsection .btn{
+    padding: 15px;
+    background-color: aqua;
+    border: 3px solid white;
+    font-size: 20px;
+}
+.leftsection .btn:hover{
+    padding: 15px;
+    background-color: black;
+    border: 3px solid white;
+    font-size: 20px;
+    color:white;
+    cursor: pointer;
+}
+.leftsection .buttons{
+    padding: 20px;
+}
+
+.rightsection{
+
+    width: 50%;
+}
+ .rightsection img{
+    width: 500px;
+    height: 300px;
+}
+.leftsection img{
+    width: 250px;
+    height: 400px;
+}
+.secondsection{
+    max-width: 80vw;
+    margin: auto;
+    height: 80vh;
+}
+.secondsection h1{
+    font-size: 2.5rem;
+}
+
+main hr{
+    border:0cap;
+    margin:40px 80px;
+
+    background-color: white;
+    
+
+height: 2px;
+}
+.secondsection .box{
+    background-color: white;
+    width: 80vw;
+    height: 2px;
+    margin: 56px 0px;
+    display: flex;
+}
+.secondsection .vertical{
+    height: 100px;
+    width: 2px;
+    background-color: white;
+  
+    margin: 0px 150px;
+}
+.image-top{
+    width: 20px;
+    position: relative;
+    top: -30px;
+    left: -10px;
+}
+.vertical-title{
+    position: relative;
+    width: 150px;
+    top: 80px;
+    font-size: 15px;
+
+}
+.vertical-desc{
+    position: relative;
+    top:86px;
+    color: gray;
+    width: 150px;
+    font-size: 12px;
+
+}
+footer{
+    background-color: blue;
+    border: 3px solid white;
+   
+}
+footer .footer-rights{
+text-align: center;
+color: wheat;
+padding: 20px 0px;
+
+
+}
+.footer{
+    display: flex;
+    padding: 25px 100px;
+    justify-content: space-evenly;
+}
+footer ul{
+    list-style: none;
+}
+.footer >div {
+    width: 223px;
+}
